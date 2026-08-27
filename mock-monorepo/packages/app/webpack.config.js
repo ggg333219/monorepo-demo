@@ -16,11 +16,11 @@ module.exports = {
       {
         test: /\.ts$/,
         use: 'ts-loader',
-        exclude: /node_modules/,
+        include: [path.resolve(__dirname, 'src')],
       },
     ],
   },
   plugins: [
-    new TypescriptAliasPlugin({ targetPackage: 'sdk' }),
+    new TypescriptAliasPlugin({ packages: ['sdk'] }),
   ],
 };

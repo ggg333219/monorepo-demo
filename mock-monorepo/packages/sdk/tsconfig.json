@@ -1,8 +1,19 @@
 {
   "compilerOptions": {
+    "target": "ES2015",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "strict": true,
+    "declaration": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
     "baseUrl": ".",
     "paths": {
       "@sdk/*": ["./src/*"]
     }
-  }
+  },
+  "include": [
+    "src/**/*"
+  ]
 }
