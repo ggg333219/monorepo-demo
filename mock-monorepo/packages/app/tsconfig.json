@@ -7,7 +7,10 @@
     "strict": false,
     "baseUrl": ".",
     "paths": {
-      "@sdk/*": ["../sdk/src/*"]
+      "@sdk/*": [
+        "../sdk/src/*",
+        "../sdk/dist/*"
+      ]
     }
   },
   "include": [

@@ -2,6 +2,7 @@ const path = require('path');
 const TypescriptAliasPlugin = require('./plugins/tsconfig-alias-plugin');
 
 module.exports = {
+  context: __dirname,
   mode: 'development',
   entry: './src/index.ts',
   output: {
